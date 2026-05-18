@@ -17,7 +17,7 @@ const likeSchema = new mongoose.Schema<ILike>({
             return !this.postId
         }
     }
-}, {timestamps: true})
+}, {timestamps: true , strictQuery: true})
 
 const likeModel = mongoose.model<ILike>("Like", likeSchema);
 

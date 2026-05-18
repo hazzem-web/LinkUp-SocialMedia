@@ -14,7 +14,7 @@ const commentSchema = new mongoose.Schema<IComment>({
         type: String, 
         required: true 
     },
-}, { timestamps: true })
+}, { timestamps: true, strictQuery: true })
 
 const commentModel = mongoose.model<IComment>("Comment", commentSchema);
 export default commentModel;

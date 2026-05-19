@@ -113,7 +113,7 @@ class AuthService {
       { returnDocument: "after" },
     );
 
-    this.redisService.redisDelete(`otp::${user?._id}`);
+    await redisService.redisDelete(`OTP::${user?._id}`);
 
     if (!user) {
       throw new BadRequestException("unexpected error");
@@ -143,6 +143,7 @@ class AuthService {
     event.emit("Login", userData);
     return { userData, accessToken, refreshToken };
   }
+
 }
 
 export default new AuthService();

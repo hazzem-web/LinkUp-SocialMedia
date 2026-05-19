@@ -37,4 +37,6 @@ router.post('/signup/gmail', async (req,res)=>{
     return SuccessResponse({res, message: 'user signup successfully', status:200, data});
 })
 
+router.delete('', async ()=>{});
+
 export default router ; 

@@ -28,4 +28,3 @@ export const sendEmail = async ({
 
   console.log("Message sent:", info.messageId);
 }
-

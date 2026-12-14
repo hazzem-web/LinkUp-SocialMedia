@@ -7,7 +7,7 @@ import { Types } from 'mongoose';
 import { NotFoundException } from '../exceptions';
 import { getMessaging } from 'firebase-admin/messaging';
 
-let serviceAccountBuffer = readFileSync(resolve("socialmedia-1210b-firebase-adminsdk-fbsvc-35d6810f0b.json"));
+let serviceAccountBuffer = readFileSync(resolve("socialmedia-1210b-firebase-adminsdk-fbsvc-4a05dbe149.json"));
 let serviceAccount = JSON.parse(serviceAccountBuffer.toString());
 
 
